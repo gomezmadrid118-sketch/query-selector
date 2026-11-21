@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de aprendices</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Ejercicio 1: APrendices</a>
+        <a href="ejercicio2.html">Ejercicio 2: Mascotas</a>
+    </nav>
+    <h1>Registro de aprendices</h1>
+    <form action="" id="formulario">
+        <label for="">
+            Nombre completo:
+            <input type="text" name="nombre" required>
+        </label>
+        <br>
+        <label for="">
+            Correo:
+            <input type="email" name="correo" required>
+        </label>
+        <br>
+        <label for="">
+            Documento:
+            <input type="number" name="documento" required>
+        </label>
+        <br>
+        <label for="">
+            Telefono:
+            <input type="tel" name="telefono" required>
+        </label>
+        <br>
+        <label for="">
+            Fecha de nacimiento:
+            <input type="date" name="fecha" required>
+        </label>
+        <br>
+        <label for="">
+            Programa de formación:
+            <select name="programa" id="" required>
+                <option value="">Seleccione</option>
+                <option value="ADSO">ADSO</option>
+                <option value="Multimedia">Multimedia</option>
+                <option value="Redes">Redes</option>
+            </select>
+        </label>
+        <br>
+        <span>Jornada:</span>
+        <label for=""><input type="radio" name="jornada" value="Diurna" required>Diurna</label>
+        <label for=""><input type="radio" name="jornada" value="Nocturna" required>Nocturna</label>
+        <br>
+        <label for="">
+            <input type="checkbox" name="acepta" required>
+            Apecto el tratamiento de datos
+        </label>
+        <br>
+        <button type="submit">Registrar</button>
+        <button type="reset">Limpiar</button>
+    </form>
+
+    <hr>
+    <h2>Información registrada</h2>
+    <div id="resultado"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
