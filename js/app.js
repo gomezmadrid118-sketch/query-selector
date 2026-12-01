@@ -1,10 +1,10 @@
 const formulario = document.querySelector('#formulario');
-const resultado = document.querySelector('#resultados');
+const resultado = document.querySelector('#resultado');
 
 formulario.addEventListener('submit', function(event){
     event.preventDefault();
 
-    const datos = new formData(formulario);
+    const datos = new FormData(formulario);
     const aprendiz = {};
 
     for(const [campo, valor] of datos.entries()){
